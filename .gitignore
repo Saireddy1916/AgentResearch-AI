@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+
+research_report.md
+research_results.json
+
+.env
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+research_report.md
+research_results.json
